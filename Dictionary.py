@@ -1,20 +1,13 @@
-"""creat a dictionary containing your name, college, department and age. 
-print each value seperatly."""
+skill = {
+    "CSE","IT","AIML"
+}
+dict = {
+    "key":"values",
+    "name":"arjun",
+    "age":20,
+    "department":"CSE",
+    "skills":skill
+}
 
-def main():
-    
-    student = {
-        "Name" : "Arjun M",
-        "Age" : 20,
-        "College" : "Hindusthan college",
-        "Department" : "BE CSE"
-    }
-    
-    print(student)
-    print("-----------------------------------------------------------------------------------")
-    student["Age"] = 21 # it's update the age.
-    del student["College"] # it delete te college in the list.
-    print(student["Age"])  #it print the seperate key'values.
-    print(student)
-    
-main()
+for key, value in dict.items():
+    print(key ,":", value)
